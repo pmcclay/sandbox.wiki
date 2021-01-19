@@ -1,2 +1,2 @@
 foo
-![alt](../blob/docs/images/endPlateSort.jpg)
+![alt](../blob/main/docs/images/endPlateSort.jpg)
